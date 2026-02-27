@@ -1,0 +1,9 @@
+2026-02-27 12:09:46,899 [INFO] Created log file
+2026-02-27 12:09:46,953 [INFO] Building cells.
+2026-02-27 12:09:46,992 [INFO] Building recurrent connections
+2026-02-27 12:09:47,116 [INFO] Running simulation for 1000.000 ms with the time step 0.100 ms
+2026-02-27 12:09:47,116 [INFO] Starting timestep: 0 at t_sim: 0.000 ms
+2026-02-27 12:09:47,117 [INFO] Block save every 5000 steps
+2026-02-27 12:09:49,402 [INFO]     step:5000 t_sim:500.00 ms
+2026-02-27 12:09:51,683 [INFO]     step:10000 t_sim:1000.00 ms
+2026-02-27 12:09:51,702 [INFO] Simulation completed in 4.586 seconds 
